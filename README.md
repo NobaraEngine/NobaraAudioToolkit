@@ -31,7 +31,7 @@ libvorbis (submodules of `native/`) and the small C interface
 ## Building
 
 ```powershell
-git clone --recurse-submodules https://github.com/maelkobura/NobaraAudioToolkit.git
+git clone --recurse-submodules https://github.com/NobaraEngine/NobaraAudioToolkit.git
 cd NobaraAudioToolkit
 ./scripts/build-native.ps1          # CMake and an x64 C compiler (MSVC)
 dotnet test tests/Nobara.AudioToolkit.Tests -c Release

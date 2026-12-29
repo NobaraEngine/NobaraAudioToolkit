@@ -15,8 +15,8 @@
     <Description>Reads WAV and FLAC files and encodes audio to Ogg Vorbis with libvorbis, the reference encoder, for build tools. Ships the native library for win-x64.</Description>
     <PackageTags>audio;vorbis;ogg;flac;wav;encoder</PackageTags>
     <PackageLicenseExpression>MIT AND BSD-3-Clause</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/maelkobura/NobaraAudioToolkit</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/maelkobura/NobaraAudioToolkit</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/NobaraEngine/NobaraAudioToolkit</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/NobaraEngine/NobaraAudioToolkit</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
